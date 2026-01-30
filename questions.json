@@ -1,0 +1,132 @@
+[
+  {
+    "type": "mcq",
+    "prompt": "What is the capital of France?",
+    "options": ["Berlin", "Paris", "Rome", "Madrid"],
+    "answer": 2,
+    "points": 2
+  },
+  {
+    "type": "truefalse",
+    "prompt": "Python is a statically typed language.",
+    "answer": false,
+    "points": 1
+  },
+  {
+    "type": "mcq",
+    "prompt": "2 + 2 * 2 = ?",
+    "options": ["6", "8", "4", "2"],
+    "answer": 1,
+    "points": 2
+  },
+  {
+    "type": "truefalse",
+    "prompt": "The Earth revolves around the Sun.",
+    "answer": true,
+    "points": 1
+  },
+  {
+    "type": "mcq",
+    "prompt": "Which planet is known as the Red Planet?",
+    "options": ["Earth", "Mars", "Venus", "Jupiter"],
+    "answer": 2,
+    "points": 2
+  },
+  {
+    "type": "truefalse",
+    "prompt": "HTML is a programming language.",
+    "answer": false,
+    "points": 1
+  },
+  {
+    "type": "mcq",
+    "prompt": "What is the boiling point of water at sea level?",
+    "options": ["90°C", "100°C", "80°C", "120°C"],
+    "answer": 2,
+    "points": 2
+  },
+  {
+    "type": "truefalse",
+    "prompt": "Lightning never strikes the same place twice.",
+    "answer": false,
+    "points": 1
+  },
+  {
+    "type": "mcq",
+    "prompt": "Which is the largest mammal?",
+    "options": ["Elephant", "Blue Whale", "Giraffe", "Hippopotamus"],
+    "answer": 2,
+    "points": 2
+  },
+  {
+    "type": "truefalse",
+    "prompt": "The Great Wall of China is visible from the moon.",
+    "answer": false,
+    "points": 1
+  },
+  {
+    "type": "mcq",
+    "prompt": "Who developed the theory of relativity?",
+    "options": ["Newton", "Einstein", "Tesla", "Galileo"],
+    "answer": 2,
+    "points": 2
+  },
+  {
+    "type": "truefalse",
+    "prompt": "Sharks are mammals.",
+    "answer": false,
+    "points": 1
+  },
+  {
+    "type": "mcq",
+    "prompt": "Which gas do plants absorb from the atmosphere?",
+    "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+    "answer": 3,
+    "points": 2
+  },
+  {
+    "type": "truefalse",
+    "prompt": "Mount Everest is the tallest mountain in the world.",
+    "answer": true,
+    "points": 1
+  },
+  {
+    "type": "mcq",
+    "prompt": "What is the hardest natural substance?",
+    "options": ["Gold", "Diamond", "Iron", "Silver"],
+    "answer": 2,
+    "points": 2
+  },
+  {
+    "type": "truefalse",
+    "prompt": "Sound travels faster than light.",
+    "answer": false,
+    "points": 1
+  },
+  {
+    "type": "mcq",
+    "prompt": "Which element has the chemical symbol 'O'?",
+    "options": ["Oxygen", "Gold", "Iron", "Hydrogen"],
+    "answer": 1,
+    "points": 2
+  },
+  {
+    "type": "truefalse",
+    "prompt": "Bats are blind.",
+    "answer": false,
+    "points": 1
+  },
+  {
+    "type": "mcq",
+    "prompt": "Who painted the Mona Lisa?",
+    "options": ["Michelangelo", "Leonardo da Vinci", "Raphael", "Donatello"],
+    "answer": 2,
+    "points": 2
+  },
+  {
+    "type": "truefalse",
+    "prompt": "Venus is the closest planet to the Sun.",
+    "answer": false,
+    "points": 1
+  }
+]
